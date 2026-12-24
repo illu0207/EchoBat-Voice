@@ -1,0 +1,14 @@
+numpy==2.2.6
+scipy>=1.15,<2
+Pillow>=11,<13
+pygame==2.6.1
+sounddevice>=0.5,<0.6
+setuptools==80.9.0
+scikit-image>=0.25,<0.27
+matplotlib>=3.9,<4
+scikit-learn==1.7.2
+threadpoolctl>=3.5,<4
+joblib>=1.4,<2
+soxr==1.0.0
+mediapipe==0.10.33
+opencv-contrib-python==4.13.0.92
